@@ -4,7 +4,7 @@ function App() {
   const [clicks, setClicks] = useState(0);
 
   const handleClick = async () => {
-    const res = await fetch("https://dont-click-button.onrender.com", {
+    const res = await fetch("https://dont-click-button.onrender.com/click", {
       method: "POST",
     });
 
